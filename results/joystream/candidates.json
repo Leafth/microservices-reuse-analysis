@@ -1,0 +1,2526 @@
+[
+  {
+    "project": "joystream",
+    "component": "@apollo/client",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "@apollo/client",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\queryNode\\api.ts",
+        "line": 1,
+        "reference": "@apollo/client",
+        "evidence": "import { ApolloClient, DocumentNode, HttpLink, InMemoryCache, NormalizedCacheObject, from } from '@apollo/client'"
+      },
+      {
+        "component": "@apollo/client",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\queryNode\\api.ts",
+        "line": 2,
+        "reference": "@apollo/client/link/error",
+        "evidence": "import { onError } from '@apollo/client/link/error'"
+      },
+      {
+        "component": "@apollo/client",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\query-node\\api.ts",
+        "line": 1,
+        "reference": "@apollo/client/core",
+        "evidence": "import { ApolloClient, DocumentNode, FetchPolicy, HttpLink, NormalizedCacheObject, from } from '@apollo/client/core'"
+      },
+      {
+        "component": "@apollo/client",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\query-node\\api.ts",
+        "line": 2,
+        "reference": "@apollo/client/link/error",
+        "evidence": "import { onError } from '@apollo/client/link/error'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@elastic/ecs-winston-format",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "@elastic/ecs-winston-format",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\logger.ts",
+        "line": 2,
+        "reference": "@elastic/ecs-winston-format",
+        "evidence": "import ecsformat from '@elastic/ecs-winston-format'"
+      },
+      {
+        "component": "@elastic/ecs-winston-format",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\logging\\LoggingService.ts",
+        "line": 3,
+        "reference": "@elastic/ecs-winston-format",
+        "evidence": "import escFormat from '@elastic/ecs-winston-format'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@joystream/opentelemetry",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@oclif/command",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\index.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "export { run } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\command-base\\ApiCommandBase.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { Command, flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\command-base\\CustomFlags.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\archive.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\server.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\cancel-invite.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\copy-bags.ts",
+        "line": 7,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\create-bucket.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\delete-bucket.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\empty-bucket.ts",
+        "line": 6,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\invite-operator.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\remove-operator.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\set-bucket-limits.ts",
+        "line": 3,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\set-global-uploading-status.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\set-replication.ts",
+        "line": 6,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-bag-limit.ts",
+        "line": 3,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-bags.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-blacklist.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-bucket-status.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-data-fee.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-data-object-bloat-bond.ts",
+        "line": 2,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-dynamic-bag-policy.ts",
+        "line": 3,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-voucher-limits.ts",
+        "line": 3,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\operator\\accept-invitation.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\operator\\set-metadata.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\cleanup.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\fetch-bucket.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { Command, flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\multihash.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { Command, flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\search-archives.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { Command, flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\verify-bag-id.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { Command, flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\index.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "export { run } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\command-base\\default.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import Command, { flags as oclifFlags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\create-bucket.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\delete-bucket-family.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\set-buckets-per-bag-limit.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\update-dynamic-bag-policy.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      },
+      {
+        "component": "@oclif/command",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\node\\set-worker.ts",
+        "line": 1,
+        "reference": "@oclif/command",
+        "evidence": "import { flags } from '@oclif/command'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@oclif/config",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@oclif/plugin-help",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/node-cache",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/send",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/url-join",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "ajv",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "ajv",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\metadata\\validationService.ts",
+        "line": 1,
+        "reference": "ajv",
+        "evidence": "import Ajv from 'ajv'"
+      },
+      {
+        "component": "ajv",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\validation\\ValidationService.ts",
+        "line": 1,
+        "reference": "ajv",
+        "evidence": "import Ajv from 'ajv'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "blake3-wasm",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "blake3-wasm",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\hashing.ts",
+        "line": 3,
+        "reference": "blake3-wasm",
+        "evidence": "import { createHash } from 'blake3-wasm'"
+      },
+      {
+        "component": "blake3-wasm",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\crypto\\ContentHash.ts",
+        "line": 1,
+        "reference": "blake3-wasm",
+        "evidence": "import { createHash, HashInput, NodeHash } from 'blake3-wasm'"
+      },
+      {
+        "component": "blake3-wasm",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\crypto\\ContentHash.ts",
+        "line": 2,
+        "reference": "blake3-wasm/dist/wasm/nodejs/blake3_js",
+        "evidence": "import { HashReader } from 'blake3-wasm/dist/wasm/nodejs/blake3_js'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "cors",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "cors",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\app.ts",
+        "line": 3,
+        "reference": "cors",
+        "evidence": "import cors from 'cors'"
+      },
+      {
+        "component": "cors",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\HttpApiBase.ts",
+        "line": 1,
+        "reference": "cors",
+        "evidence": "import cors from 'cors'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "cross-fetch",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "cross-fetch",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\queryNode\\api.ts",
+        "line": 3,
+        "reference": "cross-fetch",
+        "evidence": "import fetch from 'cross-fetch'"
+      },
+      {
+        "component": "cross-fetch",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\query-node\\api.ts",
+        "line": 4,
+        "reference": "cross-fetch",
+        "evidence": "import fetch from 'cross-fetch'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "express",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "express",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\logger.ts",
+        "line": 4,
+        "reference": "express",
+        "evidence": "import { Handler, ErrorRequestHandler } from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\multer-storage\\disk.ts",
+        "line": 6,
+        "reference": "express",
+        "evidence": "import { Request } from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\app.ts",
+        "line": 1,
+        "reference": "express",
+        "evidence": "import express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\common.ts",
+        "line": 3,
+        "reference": "express",
+        "evidence": "import * as express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\filesApi.ts",
+        "line": 5,
+        "reference": "express",
+        "evidence": "import * as express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\stateApi.ts",
+        "line": 2,
+        "reference": "express",
+        "evidence": "import * as express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\HttpApiBase.ts",
+        "line": 2,
+        "reference": "express",
+        "evidence": "import express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\OperatorApiService.ts",
+        "line": 1,
+        "reference": "express",
+        "evidence": "import express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\controllers\\operator.ts",
+        "line": 2,
+        "reference": "express",
+        "evidence": "import * as express from 'express'"
+      },
+      {
+        "component": "express",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\controllers\\public.ts",
+        "line": 1,
+        "reference": "express",
+        "evidence": "import * as express from 'express'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "express-openapi-validator",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "express-openapi-validator",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\app.ts",
+        "line": 5,
+        "reference": "express-openapi-validator",
+        "evidence": "import * as OpenApiValidator from 'express-openapi-validator'"
+      },
+      {
+        "component": "express-openapi-validator",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\app.ts",
+        "line": 6,
+        "reference": "express-openapi-validator/dist/framework/types",
+        "evidence": "import { HttpError, OpenAPIV3 } from 'express-openapi-validator/dist/framework/types'"
+      },
+      {
+        "component": "express-openapi-validator",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\app.ts",
+        "line": 20,
+        "reference": "express-openapi-validator/dist/framework/openapi.spec.loader",
+        "evidence": "import { RouteMetadata } from 'express-openapi-validator/dist/framework/openapi.spec.loader'"
+      },
+      {
+        "component": "express-openapi-validator",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\HttpApiBase.ts",
+        "line": 3,
+        "reference": "express-openapi-validator",
+        "evidence": "import * as OpenApiValidator from 'express-openapi-validator'"
+      },
+      {
+        "component": "express-openapi-validator",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\HttpApiBase.ts",
+        "line": 4,
+        "reference": "express-openapi-validator/dist/framework/types",
+        "evidence": "import { HttpError, OpenApiValidatorOpts } from 'express-openapi-validator/dist/framework/types'"
+      },
+      {
+        "component": "express-openapi-validator",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\OperatorApiService.ts",
+        "line": 3,
+        "reference": "express-openapi-validator/dist/framework/types",
+        "evidence": "import { OpenApiValidatorOpts } from 'express-openapi-validator/dist/framework/types'"
+      },
+      {
+        "component": "express-openapi-validator",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\PublicApiService.ts",
+        "line": 9,
+        "reference": "express-openapi-validator/dist/openapi.validator",
+        "evidence": "import { OpenApiValidatorOpts } from 'express-openapi-validator/dist/openapi.validator'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "express-winston",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "express-winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\logger.ts",
+        "line": 3,
+        "reference": "express-winston",
+        "evidence": "import expressWinston from 'express-winston'"
+      },
+      {
+        "component": "express-winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\HttpApiBase.ts",
+        "line": 5,
+        "reference": "express-winston",
+        "evidence": "import expressWinston from 'express-winston'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "fast-safe-stringify",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "fast-safe-stringify",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\cleanup.ts",
+        "line": 2,
+        "reference": "fast-safe-stringify",
+        "evidence": "import stringify from 'fast-safe-stringify'"
+      },
+      {
+        "component": "fast-safe-stringify",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\util\\fetch-bucket.ts",
+        "line": 2,
+        "reference": "fast-safe-stringify",
+        "evidence": "import stringify from 'fast-safe-stringify'"
+      },
+      {
+        "component": "fast-safe-stringify",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\metadata\\validationService.ts",
+        "line": 3,
+        "reference": "fast-safe-stringify",
+        "evidence": "import stringify from 'fast-safe-stringify'"
+      },
+      {
+        "component": "fast-safe-stringify",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\queryNode\\api.ts",
+        "line": 4,
+        "reference": "fast-safe-stringify",
+        "evidence": "import stringify from 'fast-safe-stringify'"
+      },
+      {
+        "component": "fast-safe-stringify",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\runtime\\api.ts",
+        "line": 11,
+        "reference": "fast-safe-stringify",
+        "evidence": "import stringify from 'fast-safe-stringify'"
+      },
+      {
+        "component": "fast-safe-stringify",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\logging\\LoggingService.ts",
+        "line": 8,
+        "reference": "fast-safe-stringify",
+        "evidence": "import stringify from 'fast-safe-stringify'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "file-type",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "file-type",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\fileInfo.ts",
+        "line": 1,
+        "reference": "file-type",
+        "evidence": "import FileType from 'file-type'"
+      },
+      {
+        "component": "file-type",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\content\\ContentService.ts",
+        "line": 7,
+        "reference": "file-type",
+        "evidence": "import FileType from 'file-type'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "graphql",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 1,
+    "references": [
+      {
+        "component": "graphql",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\query-node\\api.ts",
+        "line": 5,
+        "reference": "graphql",
+        "evidence": "import { FragmentDefinitionNode } from 'graphql'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "lodash",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "query-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\archive.ts",
+        "line": 2,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\server.ts",
+        "line": 4,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\copy-bags.ts",
+        "line": 1,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-bags.ts",
+        "line": 2,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\leader\\update-blacklist.ts",
+        "line": 6,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\ArchiveService.ts",
+        "line": 7,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\stats.ts",
+        "line": 3,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\tasks.ts",
+        "line": 3,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\tracking.ts",
+        "line": 5,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\bagsUpdate.ts",
+        "line": 1,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\queryNode\\api.ts",
+        "line": 54,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\acceptPendingObjects.ts",
+        "line": 4,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\cleanupService.ts",
+        "line": 2,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\storageObligations.ts",
+        "line": 1,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\synchronizer.ts",
+        "line": 12,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\tasks.ts",
+        "line": 2,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\filesApi.ts",
+        "line": 7,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\stateApi.ts",
+        "line": 5,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\forum.ts",
+        "line": 10,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\nft.ts",
+        "line": 11,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\utils.ts",
+        "line": 63,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\storage\\metadata.ts",
+        "line": 24,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\app\\index.ts",
+        "line": 12,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\cache\\StateCacheService.ts",
+        "line": 4,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\OperatorApiService.ts",
+        "line": 10,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\NetworkingService.ts",
+        "line": 26,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      },
+      {
+        "component": "lodash",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\parsers\\ConfigParserService.ts",
+        "line": 3,
+        "reference": "lodash",
+        "evidence": "import _ from 'lodash'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "multihashes",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "multihashes",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\hashing.ts",
+        "line": 1,
+        "reference": "multihashes",
+        "evidence": "import * as multihash from 'multihashes'"
+      },
+      {
+        "component": "multihashes",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\crypto\\ContentHash.ts",
+        "line": 3,
+        "reference": "multihashes",
+        "evidence": "import { toB58String, encode } from 'multihashes'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "node-cache",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "node-cache",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\caching\\newUploads.ts",
+        "line": 1,
+        "reference": "node-cache",
+        "evidence": "import NodeCache from 'node-cache'"
+      },
+      {
+        "component": "node-cache",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\caching\\tokenNonceKeeper.ts",
+        "line": 1,
+        "reference": "node-cache",
+        "evidence": "import NodeCache from 'node-cache'"
+      },
+      {
+        "component": "node-cache",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\stateApi.ts",
+        "line": 6,
+        "reference": "node-cache",
+        "evidence": "import NodeCache from 'node-cache'"
+      },
+      {
+        "component": "node-cache",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\cache\\StateCacheService.ts",
+        "line": 6,
+        "reference": "node-cache",
+        "evidence": "import NodeCache from 'node-cache'"
+      },
+      {
+        "component": "node-cache",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\logging\\LoggingService.ts",
+        "line": 9,
+        "reference": "node-cache",
+        "evidence": "import NodeCache from 'node-cache'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "proper-lockfile",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 1,
+    "references": [
+      {
+        "component": "proper-lockfile",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\tracking.ts",
+        "line": 3,
+        "reference": "proper-lockfile",
+        "evidence": "import lockfile from 'proper-lockfile'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "send",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "send",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\webApi\\controllers\\filesApi.ts",
+        "line": 9,
+        "reference": "send",
+        "evidence": "import send from 'send'"
+      },
+      {
+        "component": "send",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\controllers\\public.ts",
+        "line": 3,
+        "reference": "send",
+        "evidence": "import send from 'send'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "subscriptions-transport-ws",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "tslib",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "query-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "url-join",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "url-join",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\cleanupService.ts",
+        "line": 4,
+        "reference": "url-join",
+        "evidence": "import urljoin from 'url-join'"
+      },
+      {
+        "component": "url-join",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\tasks.ts",
+        "line": 6,
+        "reference": "url-join",
+        "evidence": "import urljoin from 'url-join'"
+      },
+      {
+        "component": "url-join",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\command-base\\node.ts",
+        "line": 2,
+        "reference": "url-join",
+        "evidence": "import urljoin from 'url-join'"
+      },
+      {
+        "component": "url-join",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\controllers\\public.ts",
+        "line": 19,
+        "reference": "url-join",
+        "evidence": "import urljoin from 'url-join'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "winston",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\logger.ts",
+        "line": 1,
+        "reference": "winston",
+        "evidence": "import winston, { transport } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\ArchiveService.ts",
+        "line": 19,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\stats.ts",
+        "line": 1,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\archive\\tasks.ts",
+        "line": 12,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\bagsUpdate.ts",
+        "line": 9,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\sync\\cleanupService.ts",
+        "line": 12,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\app\\index.ts",
+        "line": 6,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\command-base\\default.ts",
+        "line": 7,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\schemas\\configSchema.ts",
+        "line": 2,
+        "reference": "winston",
+        "evidence": "import winston from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\cache\\StateCacheService.ts",
+        "line": 1,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\content\\ContentService.ts",
+        "line": 5,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\HttpApiBase.ts",
+        "line": 7,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\logging\\LoggingService.ts",
+        "line": 2,
+        "reference": "winston",
+        "evidence": "import winston, { Logger, LoggerOptions } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\NetworkingService.ts",
+        "line": 3,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\controllers\\operator.ts",
+        "line": 1,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\httpApi\\controllers\\public.ts",
+        "line": 2,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\query-node\\api.ts",
+        "line": 6,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\runtime\\api.ts",
+        "line": 9,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      },
+      {
+        "component": "winston",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\networking\\storage-node\\api.ts",
+        "line": 4,
+        "reference": "winston",
+        "evidence": "import { Logger } from 'winston'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "winston-daily-rotate-file",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "winston-daily-rotate-file",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\logger.ts",
+        "line": 6,
+        "reference": "winston-daily-rotate-file",
+        "evidence": "import 'winston-daily-rotate-file'"
+      },
+      {
+        "component": "winston-daily-rotate-file",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\logging\\LoggingService.ts",
+        "line": 11,
+        "reference": "winston-daily-rotate-file",
+        "evidence": "import 'winston-daily-rotate-file'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "winston-elasticsearch",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "winston-elasticsearch",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\logger.ts",
+        "line": 5,
+        "reference": "winston-elasticsearch",
+        "evidence": "import { ElasticsearchTransport } from 'winston-elasticsearch'"
+      },
+      {
+        "component": "winston-elasticsearch",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\logging\\LoggingService.ts",
+        "line": 4,
+        "reference": "winston-elasticsearch",
+        "evidence": "import { ElasticsearchTransport } from 'winston-elasticsearch'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@graphql-codegen/cli",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@graphql-codegen/import-types-preset",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@graphql-codegen/typescript",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@graphql-codegen/typescript-document-nodes",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@graphql-codegen/typescript-operations",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@oclif/dev-cli",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@oclif/test",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@openapitools/openapi-generator-cli",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/chai",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/cors",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/mocha",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/node",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@types/ws",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "chai",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "globby",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "json-schema-to-typescript",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 2,
+    "references": [
+      {
+        "component": "json-schema-to-typescript",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\metadata\\generateTypes.ts",
+        "line": 7,
+        "reference": "json-schema-to-typescript",
+        "evidence": "import { compile } from 'json-schema-to-typescript'"
+      },
+      {
+        "component": "json-schema-to-typescript",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\schemas\\scripts\\generateTypes.ts",
+        "line": 3,
+        "reference": "json-schema-to-typescript",
+        "evidence": "import { compile } from 'json-schema-to-typescript'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "mocha",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "nyc",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "openapi-typescript",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "ts-node",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "typescript",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "distributor-node",
+      "storage-node"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@joystream/metadata-protobuf",
+    "origin": "internal_candidate",
+    "location": "projects\\joystream\\metadata-protobuf",
+    "declared_services": [],
+    "services_with_references": [
+      "distributor-node",
+      "query-node",
+      "storage-node"
+    ],
+    "declared_services_count": null,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\commands\\operator\\set-metadata.ts",
+        "line": 6,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { StorageBucketOperatorMetadata, IStorageBucketOperatorMetadata } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\bounty.ts",
+        "line": 2,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { BountyMetadata, BountyWorkData } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\common.ts",
+        "line": 8,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { AnyMetadataClass, DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\common.ts",
+        "line": 9,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { metaToObject } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\council.ts",
+        "line": 13,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { CouncilCandidacyNoteMetadata } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\council.ts",
+        "line": 14,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { isSet } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\forum.ts",
+        "line": 5,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { ForumPostMetadata, ForumThreadMetadata } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\forum.ts",
+        "line": 6,
+        "reference": "@joystream/metadata-protobuf/consts",
+        "evidence": "import { MAX_TAGS_PER_FORUM_THREAD } from '@joystream/metadata-protobuf/consts'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\forum.ts",
+        "line": 7,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { isSet } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\membership.ts",
+        "line": 5,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { IMemberRemarked, IMembershipMetadata, MemberRemarked, MembershipMetadata } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\membership.ts",
+        "line": 6,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\membership.ts",
+        "line": 7,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { isSet } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\proposalsDiscussion.ts",
+        "line": 5,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { ProposalsDiscussionPostMetadata } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\workingGroups.ts",
+        "line": 6,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import {\n  ApplicationMetadata,\n  IAddUpcomingOpening,\n  IOpeningMetadata,\n  IRemoveUpcomingOpening,\n  ISetGroupMetadata,\n  IWorkingGroupMetadata,\n  IWorkingGroupMetadataAction,\n  OpeningMetadata,\n  RemarkMetadataAction,\n  WorkingGroupMetadataAction,\n} from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\workingGroups.ts",
+        "line": 18,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\workingGroups.ts",
+        "line": 19,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { isSet } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\app.ts",
+        "line": 2,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { ICreateApp, IUpdateApp } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\app.ts",
+        "line": 3,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\app.ts",
+        "line": 4,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { integrateMeta } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\channel.ts",
+        "line": 5,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import {\n  AppAction,\n  ChannelMetadata,\n  ChannelModeratorRemarked,\n  ChannelOwnerRemarked,\n  IChannelModeratorRemarked,\n  IChannelOwnerRemarked,\n  IMakeChannelPayment,\n} from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\channel.ts",
+        "line": 73,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\commentAndReaction.ts",
+        "line": 2,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import {\n  BanOrUnbanMemberFromChannel,\n  IBanOrUnbanMemberFromChannel,\n  ICreateComment,\n  IDeleteComment,\n  IEditComment,\n  IModerateComment,\n  IPinOrUnpinComment,\n  IReactComment,\n  IReactVideo,\n  IVideoReactionsPreference,\n  PinOrUnpinComment,\n  ReactVideo,\n  VideoReactionsPreference,\n} from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\commentAndReaction.ts",
+        "line": 17,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\utils.ts",
+        "line": 2,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import {\n  IAppAction,\n  IChannelMetadata,\n  ILicense,\n  IMediaType,\n  IPublishedBeforeJoystream,\n  ISubtitleMetadata,\n  IVideoMetadata,\n} from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\utils.ts",
+        "line": 11,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { integrateMeta, isSet, isValidLanguageCode } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\utils.ts",
+        "line": 51,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\video.ts",
+        "line": 6,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { AppAction, AppActionMetadata, ContentMetadata, IAppAction, IVideoMetadata } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\video.ts",
+        "line": 7,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\video.ts",
+        "line": 8,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { integrateMeta } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\videoCategory.ts",
+        "line": 2,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { ICreateVideoCategory } from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\videoCategory.ts",
+        "line": 3,
+        "reference": "@joystream/metadata-protobuf/types",
+        "evidence": "import { DecodedMetadataObject } from '@joystream/metadata-protobuf/types'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\storage\\metadata.ts",
+        "line": 16,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import {\n  DistributionBucketOperatorMetadata as DistributionBucketOperatorMetadataProto,\n  StorageBucketOperatorMetadata as StorageBucketOperatorMetadataProto,\n  DistributionBucketFamilyMetadata as DistributionBucketFamilyMetadataProto,\n  INodeLocationMetadata,\n  GeographicalArea as GeographicalAreaProto,\n} from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\storage\\metadata.ts",
+        "line": 23,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { isSet, isEmptyObject, isValidCountryCode, isValidSubdivisionCode } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\set-bucket-family-metadata.ts",
+        "line": 5,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import {\n  DistributionBucketFamilyMetadata,\n  GeographicalArea,\n  IDistributionBucketFamilyMetadata,\n} from '@joystream/metadata-protobuf'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\set-bucket-family-metadata.ts",
+        "line": 11,
+        "reference": "@joystream/metadata-protobuf/utils",
+        "evidence": "import { isValidCountryCode, isValidSubdivisionCode } from '@joystream/metadata-protobuf/utils'"
+      },
+      {
+        "component": "@joystream/metadata-protobuf",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\operator\\set-metadata.ts",
+        "line": 5,
+        "reference": "@joystream/metadata-protobuf",
+        "evidence": "import { DistributionBucketOperatorMetadata, IDistributionBucketOperatorMetadata } from '@joystream/metadata-protobuf'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@joystream/types",
+    "origin": "internal_candidate",
+    "location": "projects\\joystream\\types",
+    "declared_services": [],
+    "services_with_references": [
+      "distributor-node",
+      "query-node",
+      "storage-node"
+    ],
+    "declared_services_count": null,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "@joystream/types",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\command-base\\ApiCommandBase.ts",
+        "line": 13,
+        "reference": "@joystream/types",
+        "evidence": "import { JOYSTREAM_ADDRESS_PREFIX } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\bagsUpdate.ts",
+        "line": 11,
+        "reference": "@joystream/types",
+        "evidence": "import { createType } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\helpers\\bagTypes.ts",
+        "line": 7,
+        "reference": "@joystream/types",
+        "evidence": "import { createType, keysOf } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\bounty.ts",
+        "line": 3,
+        "reference": "@joystream/types/augment",
+        "evidence": "import {\n  AssuranceContractType,\n  BountyActor,\n  BountyId,\n  EntryId,\n  FundingType,\n  OracleWorkEntryJudgment,\n} from '@joystream/types/augment'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\bounty.ts",
+        "line": 11,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import { MemberId } from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\common.ts",
+        "line": 10,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import { MemberId, WorkerId } from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\membership.ts",
+        "line": 8,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import { MemberId } from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\workingGroups.ts",
+        "line": 20,
+        "reference": "@joystream/types",
+        "evidence": "import { createType } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\channel.ts",
+        "line": 14,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import { DataObjectId } from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\utils.ts",
+        "line": 52,
+        "reference": "@joystream/types",
+        "evidence": "import { createType } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\utils.ts",
+        "line": 53,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import { DataObjectId } from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\content\\video.ts",
+        "line": 9,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import { ChannelId, DataObjectId, VideoId } from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\src\\storage\\utils.ts",
+        "line": 22,
+        "reference": "@joystream/types/primitives",
+        "evidence": "import {\n  DataObjectId,\n  DistributionBucketFamilyId,\n  DistributionBucketIndex,\n  WorkerId,\n} from '@joystream/types/primitives'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\update-bag.ts",
+        "line": 1,
+        "reference": "@joystream/types",
+        "evidence": "import { createType } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\commands\\leader\\update-dynamic-bag-policy.ts",
+        "line": 5,
+        "reference": "@joystream/types",
+        "evidence": "import { createType } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\parsers\\BagIdParserService.ts",
+        "line": 1,
+        "reference": "@joystream/types",
+        "evidence": "import { createType, keysOf } from '@joystream/types'"
+      },
+      {
+        "component": "@joystream/types",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\services\\parsers\\BucketIdParserService.ts",
+        "line": 2,
+        "reference": "@joystream/types",
+        "evidence": "import { createType } from '@joystream/types'"
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "joystream",
+    "component": "@joystream/prettier-config",
+    "origin": "internal_candidate",
+    "location": "projects\\joystream\\devops\\prettier-config",
+    "declared_services": [],
+    "services_with_references": [
+      "distributor-node",
+      "query-node",
+      "storage-node"
+    ],
+    "declared_services_count": null,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "@joystream/prettier-config",
+        "service": "storage-node",
+        "file": "projects\\joystream\\storage-node\\src\\services\\metadata\\generateTypes.ts",
+        "line": 11,
+        "reference": "@joystream/prettier-config",
+        "evidence": "require('@joystream/prettier-config')"
+      },
+      {
+        "component": "@joystream/prettier-config",
+        "service": "query-node",
+        "file": "projects\\joystream\\query-node\\mappings\\.prettierrc.js",
+        "line": 2,
+        "reference": "@joystream/prettier-config",
+        "evidence": "require('@joystream/prettier-config')"
+      },
+      {
+        "component": "@joystream/prettier-config",
+        "service": "distributor-node",
+        "file": "projects\\joystream\\distributor-node\\src\\schemas\\scripts\\generateTypes.ts",
+        "line": 7,
+        "reference": "@joystream/prettier-config",
+        "evidence": "require('@joystream/prettier-config')"
+      }
+    ],
+    "status": "candidate"
+  }
+]

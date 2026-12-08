@@ -1,0 +1,634 @@
+[
+  {
+    "project": "fluidframework",
+    "component": "express",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "ioredis",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [
+      "routerlicious"
+    ],
+    "declared_services_count": 2,
+    "referenced_services_count": 1,
+    "references": [
+      {
+        "component": "ioredis",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\deli\\index.ts",
+        "line": 20,
+        "reference": "ioredis",
+        "evidence": "import type { RedisOptions, ClusterOptions } from \"ioredis\""
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "nconf",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [
+      "routerlicious"
+    ],
+    "declared_services_count": 3,
+    "referenced_services_count": 1,
+    "references": [
+      {
+        "component": "nconf",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\copier\\index.ts",
+        "line": 9,
+        "reference": "nconf",
+        "evidence": "import type { Provider } from \"nconf\""
+      },
+      {
+        "component": "nconf",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\deli\\index.ts",
+        "line": 21,
+        "reference": "nconf",
+        "evidence": "import type { Provider } from \"nconf\""
+      },
+      {
+        "component": "nconf",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\kafka-service\\command.ts",
+        "line": 11,
+        "reference": "nconf",
+        "evidence": "import type nconf from \"nconf\""
+      },
+      {
+        "component": "nconf",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\scribe\\index.ts",
+        "line": 31,
+        "reference": "nconf",
+        "evidence": "import type { Provider } from \"nconf\""
+      },
+      {
+        "component": "nconf",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\scriptorium\\index.ts",
+        "line": 20,
+        "reference": "nconf",
+        "evidence": "import type { Provider } from \"nconf\""
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "winston",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "declared_services_count": 3,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "winston",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\alfred\\www.ts",
+        "line": 17,
+        "reference": "winston",
+        "evidence": "import * as winston from \"winston\""
+      },
+      {
+        "component": "winston",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\deli\\index.ts",
+        "line": 22,
+        "reference": "winston",
+        "evidence": "import * as winston from \"winston\""
+      },
+      {
+        "component": "winston",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\kafka-service\\command.ts",
+        "line": 12,
+        "reference": "winston",
+        "evidence": "import * as winston from \"winston\""
+      },
+      {
+        "component": "winston",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\nexus\\www.ts",
+        "line": 14,
+        "reference": "winston",
+        "evidence": "import * as winston from \"winston\""
+      },
+      {
+        "component": "winston",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\riddler\\www.ts",
+        "line": 14,
+        "reference": "winston",
+        "evidence": "import * as winston from \"winston\""
+      },
+      {
+        "component": "winston",
+        "service": "gitrest",
+        "file": "projects\\fluidframework\\server\\gitrest\\packages\\gitrest\\src\\www.ts",
+        "line": 11,
+        "reference": "winston",
+        "evidence": "import winston from \"winston\""
+      },
+      {
+        "component": "winston",
+        "service": "historian",
+        "file": "projects\\fluidframework\\server\\historian\\packages\\historian\\src\\www.ts",
+        "line": 11,
+        "reference": "winston",
+        "evidence": "import * as winston from \"winston\""
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@fluidframework/build-common",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@fluidframework/eslint-config-fluid",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@types/nconf",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@types/node",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "concurrently",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "eslint",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "prettier",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "rimraf",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "typescript",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 3,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "body-parser",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "compression",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "cors",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "debug",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "uuid",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@types/cors",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@types/debug",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@types/supertest",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@types/uuid",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "async",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "supertest",
+    "origin": "unverified",
+    "location": "",
+    "declared_services": [
+      "gitrest",
+      "historian"
+    ],
+    "services_with_references": [],
+    "declared_services_count": 2,
+    "referenced_services_count": 0,
+    "references": [],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@fluidframework/server-services-shared",
+    "origin": "internal_candidate",
+    "location": "projects\\fluidframework\\server\\routerlicious\\packages\\services-shared",
+    "declared_services": [],
+    "services_with_references": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "declared_services_count": null,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "@fluidframework/server-services-shared",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\alfred\\www.ts",
+        "line": 12,
+        "reference": "@fluidframework/server-services-shared",
+        "evidence": "import { runService } from \"@fluidframework/server-services-shared\""
+      },
+      {
+        "component": "@fluidframework/server-services-shared",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\kafka-service\\command.ts",
+        "line": 8,
+        "reference": "@fluidframework/server-services-shared",
+        "evidence": "import { runService } from \"@fluidframework/server-services-shared\""
+      },
+      {
+        "component": "@fluidframework/server-services-shared",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\nexus\\www.ts",
+        "line": 12,
+        "reference": "@fluidframework/server-services-shared",
+        "evidence": "import { runService } from \"@fluidframework/server-services-shared\""
+      },
+      {
+        "component": "@fluidframework/server-services-shared",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\riddler\\www.ts",
+        "line": 12,
+        "reference": "@fluidframework/server-services-shared",
+        "evidence": "import { runService } from \"@fluidframework/server-services-shared\""
+      },
+      {
+        "component": "@fluidframework/server-services-shared",
+        "service": "gitrest",
+        "file": "projects\\fluidframework\\server\\gitrest\\packages\\gitrest\\src\\www.ts",
+        "line": 9,
+        "reference": "@fluidframework/server-services-shared",
+        "evidence": "import { runService } from \"@fluidframework/server-services-shared\""
+      },
+      {
+        "component": "@fluidframework/server-services-shared",
+        "service": "historian",
+        "file": "projects\\fluidframework\\server\\historian\\packages\\historian\\src\\www.ts",
+        "line": 9,
+        "reference": "@fluidframework/server-services-shared",
+        "evidence": "import { runService } from \"@fluidframework/server-services-shared\""
+      }
+    ],
+    "status": "candidate"
+  },
+  {
+    "project": "fluidframework",
+    "component": "@fluidframework/server-services-utils",
+    "origin": "internal_candidate",
+    "location": "projects\\fluidframework\\server\\routerlicious\\packages\\services-utils",
+    "declared_services": [],
+    "services_with_references": [
+      "gitrest",
+      "historian",
+      "routerlicious"
+    ],
+    "declared_services_count": null,
+    "referenced_services_count": 3,
+    "references": [
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\alfred\\www.ts",
+        "line": 13,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import {\n\tconfigureGlobalAbortControllerContext,\n\tconfigureLogging,\n} from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\deli\\index.ts",
+        "line": 16,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import {\n\tRedisClientConnectionManager,\n\ttype IRedisClientConnectionManager,\n} from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\kafka-service\\command.ts",
+        "line": 9,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import { configureLogging } from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\nexus\\www.ts",
+        "line": 13,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import { configureLogging } from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\riddler\\www.ts",
+        "line": 13,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import { configureLogging } from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "routerlicious",
+        "file": "projects\\fluidframework\\server\\routerlicious\\packages\\routerlicious\\src\\scriptorium\\index.ts",
+        "line": 15,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import {\n\tdeleteSummarizedOps,\n\texecuteOnInterval,\n\tFluidServiceErrorCode,\n} from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "gitrest",
+        "file": "projects\\fluidframework\\server\\gitrest\\packages\\gitrest\\src\\www.ts",
+        "line": 10,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import { configureLogging } from \"@fluidframework/server-services-utils\""
+      },
+      {
+        "component": "@fluidframework/server-services-utils",
+        "service": "historian",
+        "file": "projects\\fluidframework\\server\\historian\\packages\\historian\\src\\www.ts",
+        "line": 10,
+        "reference": "@fluidframework/server-services-utils",
+        "evidence": "import { configureLogging } from \"@fluidframework/server-services-utils\""
+      }
+    ],
+    "status": "candidate"
+  }
+]

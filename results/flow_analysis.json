@@ -124,5 +124,53 @@
     "candidates_with_references": 82,
     "candidates_without_references": 36,
     "shared_names_missing_from_export": []
+  },
+  "joystream": {
+    "service_count": 3,
+    "service_manifests": [
+      "projects/joystream/storage-node/package.json",
+      "projects/joystream/query-node/package.json",
+      "projects/joystream/distributor-node/package.json"
+    ],
+    "production_declarations": 112,
+    "development_declarations": 66,
+    "all_declarations": 178,
+    "distinct_declared_names": 124,
+    "shared_declared_names": 53,
+    "valid_internal_manifests": 23,
+    "distinct_internal_names": 21,
+    "internal_candidates": 3,
+    "shared_internal_overlap": 2,
+    "external_preliminary_candidates": 51,
+    "total_candidates": 54,
+    "reference_occurrences_in_export": 202,
+    "files_with_references": 103,
+    "candidates_with_references": 26,
+    "candidates_without_references": 28,
+    "shared_names_missing_from_export": []
+  },
+  "fluidframework": {
+    "service_count": 3,
+    "service_manifests": [
+      "projects/fluidframework/server/routerlicious/packages/routerlicious/package.json",
+      "projects/fluidframework/server/gitrest/packages/gitrest/package.json",
+      "projects/fluidframework/server/historian/packages/historian/package.json"
+    ],
+    "production_declarations": 40,
+    "development_declarations": 47,
+    "all_declarations": 87,
+    "distinct_declared_names": 48,
+    "shared_declared_names": 26,
+    "valid_internal_manifests": 251,
+    "distinct_internal_names": 248,
+    "internal_candidates": 2,
+    "shared_internal_overlap": 2,
+    "external_preliminary_candidates": 24,
+    "total_candidates": 26,
+    "reference_occurrences_in_export": 27,
+    "files_with_references": 10,
+    "candidates_with_references": 5,
+    "candidates_without_references": 21,
+    "shared_names_missing_from_export": []
   }
 }
