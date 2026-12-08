@@ -8,3 +8,11 @@ venv/
 
 # Arquivos temporários
 .pytest_cache/
+
+# Clones locais usados como entrada da análise
+/projects/erxes/
+/projects/fluidframework/
+/projects/joystream/
+/projects/novu/
+/projects/overleaf/
+/projects/platform/

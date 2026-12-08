@@ -8,19 +8,16 @@ from find_references import find_references
 from find_internal_components import discover_internal_packages, find_internal_components
 
 
-PROJECT_NAME = "exemplo"
-PROJECT_PATH = "projects/exemplo"
+PROJECT_NAME = "fluidframework"
+PROJECT_PATH = "projects/fluidframework"
 
 SERVICES = [
-    str(manifest.parent)
-    for manifest in sorted([
-        *(Path(PROJECT_PATH) / "pods").glob("*/package.json"),
-        *(Path(PROJECT_PATH) / "services").glob("*/package.json"),
-        *(Path(PROJECT_PATH) / "services").glob("*/pod-*/package.json"),
-        *(Path(PROJECT_PATH) / "services").glob("*/*-pod/package.json"),
-        Path(PROJECT_PATH) / "services/ai-bot/love-agent/package.json",
-    ])
-    if manifest.is_file()
+    str(Path(PROJECT_PATH) / service)
+    for service in (
+        "server/routerlicious/packages/routerlicious",
+        "server/gitrest/packages/gitrest",
+        "server/historian/packages/historian",
+    )
 ]
 
 OUTPUT_DIR = Path("results") / PROJECT_NAME
