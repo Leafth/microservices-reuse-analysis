@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Caso utilize os artefatos desta pesquisa, cite este pacote de replicação."
+title: "Reuso em Arquiteturas de Microsserviços: Uma Caracterização de Componentes Compartilhados em Projetos Open Source"
+type: dataset
+authors:
+  - given-names: Antonio Felipe Lima
+    family-names: Rodrigues
+  - given-names: Carlos Eduardo Alves de
+    family-names: Almeida
+  - given-names: Francisco Henrique Nunes da
+    family-names: Silva
+  - given-names: Lizandra Mara de Souza
+    family-names: Pinheiro
+  - given-names: Tobias Alves
+    family-names: Couras
+  - given-names: Francisco Victor da Silva
+    family-names: Pinheiro
+repository-code: "https://github.com/Leafth/microservices-reuse-analysis"
+version: "1.0.0"
+keywords:
+  - Software Reuse
+  - Microservices
+  - Shared Components
+  - Open Source
+  - Empirical Software Engineering
