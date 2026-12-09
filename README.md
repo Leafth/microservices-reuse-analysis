@@ -127,13 +127,21 @@ A conferência das decisões de validação e caracterização pode ser realizad
 
 As etapas de validação e caracterização envolvem interpretação das evidências com apoio de LLMs e revisão pelos pesquisadores. Portanto, a execução isolada dos scripts não reproduz integralmente os resultados finais do estudo.
 
-## Autores
+## Equipe
 
-- Antonio Felipe Lima Rodrigues
-- Carlos Eduardo Alves de Almeida
-- Francisco Henrique Nunes da Silva
-- Lizandra Mara de Souza Pinheiro
-- Tobias Alves Couras
-- Francisco Victor da Silva Pinheiro
+| Foto                                                                           | Nome                              | Matrícula | GitHub                                                   |
+| ------------------------------------------------------------------------------ | --------------------------------- | --------- | -------------------------------------------------------- |
+| <img src="https://avatars.githubusercontent.com/u/100172647?v=4" width="50" /> | Antonio Felipe Lima Rodrigues     | 565195    | [@Lipez-x](https://github.com/Lipez-x)                   |
+| <img src="https://avatars.githubusercontent.com/u/117535252?v=4" width="50" /> | Carlos Eduardo Alves de Almeida   | 568109    | [@EduardoAlmeida10](https://github.com/EduardoAlmeida10) |
+| <img src="https://avatars.githubusercontent.com/u/99351206?v=4" width="50" />  | Francisco Henrique Nunes da Silva | 566487    | [@fco-henrique](https://github.com/fco-henrique)         |
+| <img src="https://avatars.githubusercontent.com/u/179061047?v=4" width="50" /> | Lizandra Mara de Souza Pinheiro   | 566175    | [@lizandrapinheiro](https://github.com/lizandrapinheiro) |
+| <img src="https://avatars.githubusercontent.com/u/95323145?v=4" width="50" />  | Tobias Alves Couras               | 565022    | [@TobiasTac](https://github.com/TobiasTac)               |
+
+### Orientador
+
+**Prof. Me. Francisco Victor da Silva Pinheiro**
+
+[Currículo Lattes](https://lattes.cnpq.br/3822537365616539) |
+[Perfil institucional](https://www.quixada.ufc.br/docente/francisco-victor-da-silva-pinheiro/)
 
 Universidade Federal do Ceará — Campus Quixadá.
