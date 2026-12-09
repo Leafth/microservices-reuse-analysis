@@ -36,6 +36,7 @@ As informações detalhadas dos projetos, incluindo os respectivos repositórios
 | `results/`               | Resultados da coleta automatizada e registros intermediários de revisão por projeto.     |
 | `tests/`                 | Testes dos mecanismos de identificação de referências.                                   |
 | `figures/`               | Figuras utilizadas no artigo.                                                            |
+| `presentation/`          | Slides utilizados na apresentação da pesquisa.                                           |
 
 ## Procedimento metodológico
 
